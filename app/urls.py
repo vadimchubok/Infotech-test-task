@@ -1,6 +1,7 @@
 from django.urls import path
-from app.views import booking
+from app.views import BookingView
+
 
 urlpatterns = [
-    path("", booking),
+    path("", BookingView.as_view()),
 ]
